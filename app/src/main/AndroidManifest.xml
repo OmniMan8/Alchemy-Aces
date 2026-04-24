@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+
+    <application
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:allowBackup="true"
+        android:enableOnBackInvokedCallback="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/alchemy"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/alchemy"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Dashboard"
+        tools:targetApi="33">
+        <service
+            android:name=".AudioService"
+            android:foregroundServiceType="mediaPlayback"
+            android:exported="false" />
+        <activity
+            android:name=".DailyCalendar"
+            android:exported="false" />
+        <activity
+            android:name=".EventEditActivity"
+            android:exported="false" />
+        <activity
+            android:name=".WeekViewActivity"
+            android:exported="true"/>
+        <activity
+            android:name=".CalendarActivity"
+            android:exported="false" />
+        <activity
+            android:name=".TimerActivity"
+            android:exported="true" />
+        <activity
+            android:name=".GPAActivity"
+            android:exported="true" />
+        <activity
+            android:name=".AddTaskActivity"
+            android:exported="true" />
+        <activity
+            android:name=".NotebookActivity"
+            android:windowSoftInputMode="adjustNothing"
+            android:exported="true" />
+        <activity android:name=".CreateNoteActivity"
+            android:exported="true"/>
+        <activity
+            android:name=".EditNoteActivity"
+            android:exported="true" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true" />
+        <activity
+            android:name=".Todolist"
+            android:exported="true" />
+        <activity
+            android:name=".MainActivity2"
+            android:exported="true" >
+        <intent-filter>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent-filter>
+    </activity>
+
+    </application>
+
+</manifest>

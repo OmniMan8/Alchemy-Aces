@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Dashboard</string>
+    <string name="home">HOME</string>
+    <string name="back"><![CDATA[<-]]></string>
+    <string name="forward"><![CDATA[->]]></string>
+    <string name="start_timer" />
+    <string-array name="priority_array">
+        <item>High</item>
+        <item>Medium</item>
+        <item>Low</item>
+    </string-array>
+    <string-array name="category_array">
+                <item>All</item>
+                <item>High</item>
+                <item>Medium</item>
+                <item>Low</item>
+            </string-array>
+    <string-array name="sound_options">
+        <item>None</item>
+        <item>Rain</item>
+        <item>Brown Noise</item>
+        <item>White Noise</item>
+    </string-array>
+    <string name="select_time">Select Time</string>
+</resources>

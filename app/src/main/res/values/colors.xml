@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="wite">#FFFFFFFF</color>
+    <color name="colorRed">#FF0000</color>
+    <color name="priority_high">#1c2951</color>
+    <color name="priority_medium">#0e4c92</color>
+    <color name="priority_low">#008ECC</color>
+    <color name="notification_color">#FF4081</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="payne">#4F6272</color>
+    <color name="payne_">#4F6272</color>
+    <color name="bitter">#EF5B5B</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="white">#B7C3F3</color>
+    <color name="red">#903636</color>
+    <color name="yellow">#FF9800</color>
+    <color name="green">#8BC34A</color>
+    <color name="LightGray">#EEE</color>
+</resources>

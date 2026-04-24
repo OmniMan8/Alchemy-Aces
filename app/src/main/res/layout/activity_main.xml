@@ -1,0 +1,207 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bitter"
+    tools:context=".MainActivity">
+
+    <include
+        android:id="@+id/notebookLayout"
+        layout="@layout/toolbar_layout" />
+
+
+    <TextView
+        android:id="@+id/text_above_recycler"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:gravity="center"
+        android:text="Dashboard"
+        android:textColor="#CFCFEA"
+        android:textSize="18sp"
+        android:layout_marginStart="10dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Add some padding between text and drawable -->
+
+    <GridLayout
+        android:id="@+id/grid"
+        android:layout_width="391dp"
+        android:layout_height="500dp"
+        android:layout_below="@+id/textView"
+        android:layout_marginStart="20dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginRight="20dp"
+        app:layout_constraintTop_toBottomOf="parent"
+        android:alignmentMode="alignMargins"
+        android:columnCount="2"
+        android:columnOrderPreserved="true"
+        android:rowCount="2">
+
+        <!-- Home Button -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:layout_margin="10dp"
+            android:background="@color/payne"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageButton
+                android:id="@+id/notebookButton"
+                android:layout_width="87dp"
+                android:layout_height="71dp"
+                android:background="@color/payne"
+                android:contentDescription="Notebook"
+                android:scaleType="fitCenter"
+                android:src="@android:drawable/ic_menu_edit"
+                 />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-thin"
+                android:text="Notebook"
+                android:textColor="@color/black"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Calendar Button -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:layout_margin="10dp"
+            android:background="@color/payne"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageButton
+                android:id="@+id/calendarButton"
+                android:layout_width="76dp"
+                android:layout_height="73dp"
+                android:background="?android:attr/selectableItemBackground"
+                android:contentDescription="Calendar"
+                android:scaleType="fitCenter"
+                android:src="@drawable/baseline_calendar_month_24" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-thin"
+                android:text="Calendar"
+                android:textAlignment="center"
+                android:textColor="@color/black"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- GPA Button -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:layout_margin="10dp"
+            android:background="@color/payne"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageButton
+                android:id="@+id/gpaButton"
+                android:layout_width="80dp"
+                android:layout_height="90dp"
+                android:background="?android:attr/selectableItemBackground"
+                android:contentDescription="GPA Calculator"
+                android:scaleType="fitCenter"
+                android:src="@drawable/baseline_calculate_24" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-thin"
+                android:text="GPA Calculator"
+                android:textColor="@color/black"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Todo Button -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:layout_margin="10dp"
+            android:background="@color/payne"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageButton
+                android:id="@+id/todoButton"
+                android:layout_width="80dp"
+                android:layout_height="92dp"
+                android:background="?android:attr/selectableItemBackground"
+                android:contentDescription="To-Do"
+                android:scaleType="centerCrop"
+                android:src="@drawable/baseline_view_list_24" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-thin"
+                android:text="To-Do"
+                android:textColor="@color/black"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+    </GridLayout>
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="200dp"
+        android:layout_height="65dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="87dp"
+        android:layout_marginEnd="182dp"
+        android:layout_marginStart="26dp"
+        android:fontFamily="sans-serif-thin"
+        android:insetLeft="10dp"
+        android:maxWidth="0dp"
+        android:text="Hi, Student👋🏽"
+        android:textAlignment="textStart"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/timerButton"/>
+
+    <ImageButton
+        android:id="@+id/timerButton"
+        android:layout_width="88dp"
+        android:layout_height="75dp"
+        android:layout_alignParentStart="true"
+        android:layout_marginStart="284dp"
+        android:layout_marginTop="83dp"
+        android:layout_marginEnd="1dp"
+        android:background="?android:attr/selectableItemBackground"
+        android:scaleType="fitEnd"
+        android:src="@drawable/your_paragraph_text"
+        android:text="Button"
+        app:layout_constraintStart_toEndOf="@+id/textView" />
+
+
+</RelativeLayout>

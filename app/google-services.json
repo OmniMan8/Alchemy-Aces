@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "506126625947",
+    "firebase_url": "https://itmda3-productivity-app-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "itmda3-productivity-app",
+    "storage_bucket": "itmda3-productivity-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:506126625947:android:f77846e903762946a0ea3e",
+        "android_client_info": {
+          "package_name": "com.alchemyaces.notebook"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAx8Q4QrpVvY93hLS-v8LfhU9T2exk00EY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:506126625947:android:4587b4613960655ca0ea3e",
+        "android_client_info": {
+          "package_name": "com.alchemyaces.productivityapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAx8Q4QrpVvY93hLS-v8LfhU9T2exk00EY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:506126625947:android:13d288d159e45e31a0ea3e",
+        "android_client_info": {
+          "package_name": "com.example.dashboard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAx8Q4QrpVvY93hLS-v8LfhU9T2exk00EY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

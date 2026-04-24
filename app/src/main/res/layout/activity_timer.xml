@@ -1,0 +1,163 @@
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#374140"
+    android:backgroundTint="#B7C3F3">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/black"
+        android:elevation="4dp"
+        android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <!-- Home Button -->
+        <Button
+            android:id="@+id/homeBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top|start"
+            android:layout_margin="10dp"
+            android:background="#404E5C"
+            android:text="Back"
+            android:textColor="#CFCFEA"
+            android:textColorLink="#E91E63"
+            app:backgroundTint="@color/black"
+            app:layout_anchorGravity="start" />
+
+        <TextView
+            android:id="@+id/textView6"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Study Session Assistant"
+            android:textColor="#CFCFEA"
+            android:textSize="18sp"
+            tools:layout_editor_absoluteX="169dp"
+            tools:layout_editor_absoluteY="21dp" />
+    </androidx.appcompat.widget.Toolbar>
+
+    <EditText
+        android:id="@+id/input_study_minutes"
+        android:layout_width="280dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="40dp"
+        android:background="#404e5c"
+        android:gravity="center"
+        android:hint="Enter Study Interval Minutes"
+        android:inputType="number"
+        android:textColorHint="#CFCFEA"
+        android:textColor="#CFCFEA"
+        android:textSize="18sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbar" />
+
+    <!-- Break Minutes Input -->
+<EditText
+    android:id="@+id/input_break_minutes"
+    android:layout_width="280dp"
+    android:layout_height="40dp"
+    android:layout_marginTop="10dp"
+    android:background="#404e5c"
+    android:gravity="center"
+    android:hint="Enter Break Interval Minutes"
+    android:inputType="number"
+    android:textColorHint="#CFCFEA"
+    android:textColor="#CFCFEA"
+    android:textSize="18sp"
+    app:layout_constraintEnd_toEndOf="parent"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintTop_toBottomOf="@id/input_study_minutes" />
+
+    <!-- Interval Status Text -->
+<TextView
+android:id="@+id/interval_status_text"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:text="Study Interval"
+android:textSize="24sp"
+android:textStyle="bold"
+android:textColor="#404e5c"
+    android:layout_marginTop="25dp"
+    app:layout_constraintTop_toBottomOf="@id/input_break_minutes"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent" />
+
+<TextView
+android:id="@+id/countdown_text"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:text="00:00"
+android:textSize="48sp"
+android:textStyle="bold"
+android:textColor="#404e5c"
+android:layout_marginTop="20dp"
+app:layout_constraintTop_toBottomOf="@id/interval_status_text"
+app:layout_constraintStart_toStartOf="parent"
+app:layout_constraintEnd_toEndOf="parent" />
+
+<Button
+android:id="@+id/button_start"
+android:layout_width="100dp"
+android:layout_height="100dp"
+android:layout_marginTop="15dp"
+    android:backgroundTint="#404e5c"
+android:text="Start"
+    android:textColor="#CFCFEA"
+app:layout_constraintBottom_toBottomOf="parent"
+app:layout_constraintEnd_toEndOf="parent"
+app:layout_constraintHorizontal_bias="0.498"
+app:layout_constraintStart_toStartOf="parent"
+app:layout_constraintTop_toBottomOf="@id/countdown_text"
+app:layout_constraintVertical_bias="0.434" />
+
+    <Button
+        android:id="@+id/button_pause_resume"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="#404e5c"
+        android:text="Pause"
+        android:textColor="#CFCFEA"
+        app:layout_constraintBottom_toTopOf="@id/button_start"
+        app:layout_constraintEnd_toStartOf="@id/button_start"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/countdown_text" />
+
+<Button
+android:id="@+id/button_stop"
+android:layout_width="100dp"
+android:layout_height="100dp"
+android:layout_marginTop="20dp"
+    android:backgroundTint="#404e5c"
+android:text="Stop"
+    android:textColor="#CFCFEA"
+app:layout_constraintTop_toBottomOf="@id/countdown_text"
+app:layout_constraintStart_toEndOf="@id/button_start"
+app:layout_constraintEnd_toEndOf="parent"
+app:layout_constraintBottom_toTopOf="@id/button_start" />
+
+    <ToggleButton
+        android:id="@+id/toggle_music_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="160dp"
+        android:background="#404e5c"
+        android:textColor="#CFCFEA"
+        android:textOff="Music Off"
+        android:textOn="Music On"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/button_stop" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="monthYearText" type="id" />
+    <item name="calendarRecyclerView" type="id" />
+    <item name="eventNameET" type="id" />
+    <item name="eventDateTV" type="id" />
+    <item name="eventTimeTV" type="id" />
+    <item name="eventListView" type="id" />
+    <item name="timerDisplay" type="id" />
+    <item name="startPauseButton" type="id" />
+    <item name="skipBreakButton" type="id" />
+    <item name="sessionSeekBar" type="id" />
+    <item name="soundSelectorSpinner" type="id" />
+    <item name="goalTitleEditText" type="id" />
+    <item name="milestoneEditText" type="id" />
+    <item name="addMilestoneButton" type="id" />
+    <item name="milestonesRecyclerView" type="id" />
+    <item name="saveGoalButton" type="id" />
+</resources>
